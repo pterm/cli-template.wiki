@@ -1,4 +1,4 @@
-- [[Home]]
-- [[Getting Started]]
-- [[Automatic Releases]]
-- [[Automatic Website Generation]]
+[[Home]]
+[[Getting Started]]
+[[Automatic Releases]]
+[[Automatic Website Generation]]
