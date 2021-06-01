@@ -62,3 +62,16 @@ To create the very first release, you can click on the `release` badge in your R
 After that, click on <kbd>Create a new release</kbd>
 
 ![image](https://user-images.githubusercontent.com/31022056/120304127-c7245d00-c2cf-11eb-812d-ce5ea0138996.png)
+
+You will now see the release page.  
+Set the tag and title to `v0.0.1` and hit <kbd>Publish release</kbd>
+
+![image](https://user-images.githubusercontent.com/31022056/120304673-487bef80-c2d0-11eb-8a36-18f48c7f5629.png)
+
+You're done! 🎉  
+You can now start to create your CLI tool!
+
+## Further releases
+
+To publish further releases, you just have to change the version in `/cmd/root.go` and push the change.  
+Our custom CI-System will do the rest.
