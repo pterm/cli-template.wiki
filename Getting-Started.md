@@ -1,5 +1,7 @@
 > This is an in-depth tutorial on how to set the template up.
 
+If you have advanced experience with GitHub, you can read a summary of this tutorial [here](https://github.com/pterm/cli-template#getting-started).
+
 # Setting your repository up
 
 ## Creating your repository from the template
