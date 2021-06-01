@@ -30,3 +30,35 @@ You can click <kbd>Generate token</kbd> now.
 Copy the generated token and save it somewhere, if you want to reuse it for different projects.  
 
 ## Adding the `Personal Access Token` as a secret to your repository
+
+You have to set the `Personal Access Token` as a secret in the repository settings, to enable automatic releases.
+
+Go to your Repository Settings -> Secrets -> <kbd>New repository secret</kbd>
+
+![image](https://user-images.githubusercontent.com/31022056/120301873-993e1900-c2cd-11eb-8d53-81b5c2f9c685.png)
+
+Set the secret name to `REPO_ACCESS_TOKEN` and paste your secret into the body.
+
+![image](https://user-images.githubusercontent.com/31022056/120302196-f0dc8480-c2cd-11eb-99d8-a51a42e629ea.png)
+
+Now click on <kbd>Add secret</kbd>
+
+## Making the first changes in your app
+
+If you finished all the steps above, you can start making some changes in the code now!  
+You might want to start with removing the template app, by removing the files: `/cmd/date.go` and `/cmd/time.go`.  
+Then you might want to change the description of your app. Do this in `/cmd/root.go`.  
+You're now ready for your first release! Don't worry, the first release does not need to contain any functionality, it's just to set up the CI system,
+and automate further releases.
+
+## First release
+
+**The first release will not be automated!**  
+
+To create the very first release, you can click on the `release` badge in your README.
+
+![image](https://user-images.githubusercontent.com/31022056/120303924-96442800-c2cf-11eb-9cbb-af3ca1a44d24.png)
+
+After that, click on <kbd>Create a new release</kbd>
+
+![image](https://user-images.githubusercontent.com/31022056/120304127-c7245d00-c2cf-11eb-812d-ce5ea0138996.png)
