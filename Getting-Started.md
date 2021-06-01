@@ -11,6 +11,14 @@ To do this, you can click the <kbd>Use this template</kbd> button, on the top of
 
 After that, you have to wait for your repository to be created.
 
+## Enable GitHub Pages
+
+> By enabling GitHub Pages, a website, containing your generated docs, will be published automatically.
+
+Go to `Repository Settings -> Pages` and set the source branch to `main` and the path to `/docs`.
+
+![image](https://user-images.githubusercontent.com/31022056/120305855-89c0cf00-c2d1-11eb-8aab-a72021cfa778.png)
+
 ## Creating a `Personal Access Token`
 
 A `Personal Access Token` is needed, to push new versions.   
